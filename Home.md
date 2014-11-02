@@ -15,6 +15,6 @@ Whats is next ?
 
 # Author and Licensing
 
-The project is an initiative and is written from amoulis. Simple student in the Embedded Systems World.
+The project is an initiative and is written by amoulis. Simple student in the Embedded Systems World.
 
 As stated previously this project is only a way of learning C++. that's why there is no license. Do what ever you want with the code, and if you think it is usefull for you, well, I'm glad :)
