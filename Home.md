@@ -5,6 +5,13 @@ CIFM (Compute It For Me) is a simple library written in C++ in oder to perform m
 There is, for now, no innovation intended, just a way of learning C++ in a more original way than programming a game or other "classical" exercise. 
 But, who knows ? Maybe later there would be more.
 
+# Mathematical Background
+What is what ?
+
+# To Do List
+Whats is next ?
+
+
 # Author and Licensing
 
 The project is an initiative and is written from amoulis. Simple student in the Embedded Systems World.
