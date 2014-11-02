@@ -7,9 +7,10 @@ But, who knows ? Maybe later there would be more.
 
 # Mathematical Background
 What is what ?
-
+[mathematical Background readings](https://github.com/amoulis/CIFM/wiki/Mathematical-Background)
 # To Do List
 Whats is next ?
+[To Do List](https://github.com/amoulis/CIFM/wiki/Todo-List)
 
 
 # Author and Licensing
