@@ -1,4 +1,4 @@
-= Introduction
+# Introduction
 
 CIFM (Compute It For Me) is a simple library written in C++ in oder to perform matrix computations (products, determinant, ...), and other realted (or not) mathematical computations and algorithms.
 
