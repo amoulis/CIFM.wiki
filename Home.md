@@ -2,4 +2,11 @@
 
 CIFM (Compute It For Me) is a simple library written in C++ in oder to perform matrix computations (products, determinant, ...), and other realted (or not) mathematical computations and algorithms.
 
-There is, for now, no innivation intended, just a way of learning C++ in a more original way than programming a game or bill management system. But, who knows ? Maybe later there would be more.
+There is, for now, no innovation intended, just a way of learning C++ in a more original way than programming a game or other "classical" exercise. 
+But, who knows ? Maybe later there would be more.
+
+# Author and Licensing
+
+The project is an initiative and is written from amoulis. Simple student in the Embedded Systems World.
+
+As stated previously this project is only a way of learning C++. that's why there is no license. Do what ever you want with the code, and if you think it is usefull for you, well, I'm glad :)
