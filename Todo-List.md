@@ -8,7 +8,7 @@ This project is done during free time, that's why there is no starting or ending
 |determinant calculation|NS|
 |Inverse Matrix|NS|
 |Overflow Handling|NS|
-|Decomposition (LU, Cholesky ...)|NS|
+|Decomposition (LU, Cholesky ...)|In Progress|
 
 
 #Optimization
