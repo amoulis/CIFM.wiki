@@ -5,10 +5,13 @@ This project is done during free time, that's why there is no starting or ending
 
 |Task| status|
 |----|-------|
-|determinant calculation|Not started|
-
+|determinant calculation|NS|
+|Inverse Matrix|NS|
+|Overflow Handling|NS|
 
 
 #Optimization
 
-
+|Task| status|
+|----|-------|
+|Faster matrix product algorithm|NS|
