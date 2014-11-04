@@ -5,10 +5,10 @@ This project is done during free time, that's why there is no starting or ending
 
 |Task| status|
 |----|-------|
-|determinant calculation|NS|
+|determinant calculation|ok for square matrix|
 |Inverse Matrix|NS|
 |Overflow Handling|NS|
-|Decomposition (LU, Cholesky ...)|In Progress|
+|Decomposition (LU, Cholesky ...)|LU done|
 
 
 #Optimization
