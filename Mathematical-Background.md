@@ -14,11 +14,14 @@ Usuals computations (A, and B are nxm Matrix, and **v** is a vector):
 * A*B  
 * A.\*B (element-wise multiplication)  
 * A* **v** (results in vector)  
-* A^(-1) (inverse of matrix. usually not computed)  
+* A$^{-1}$ (inverse of matrix. usually not computed)  
 * A+B  
 * A' (transpose of A)
 * com(A) (Commatrix of A)
 
+$$
+a_1
+$$
 ## Factorizations
 
 ## Solving Ax = b
