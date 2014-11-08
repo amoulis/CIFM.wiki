@@ -1,7 +1,12 @@
 
 # Introduction of Matrix concept
 
-vector = [x_{1} a]
+vector = [a1 a2 ... an]
+
+Matrix :  
+[a11 ..... a1n  
+           ...........  
+           an1 .....  ann]
 
 # Links
 Here is everything needed to know in order to understand CIFM.
