@@ -19,6 +19,9 @@ Usuals computations (A, and B are nxm Matrix, and **v** is a vector):
 * A' (transpose of A)
 * com(A) (Commatrix of A)
 
+## Factorizations
+
+## Solving Ax = b
 
 # Links
 Here is everything needed to know in order to understand CIFM.
