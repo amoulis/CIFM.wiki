@@ -1,7 +1,7 @@
 
 # Introduction of Matrix concept
 
-vector = [x_1 a]
+vector = [x_{1} a]
 
 # Links
 Here is everything needed to know in order to understand CIFM.
