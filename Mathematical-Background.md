@@ -47,8 +47,8 @@ There is several methods to compute in faster way the determinant of a matrix. U
 ### eigenvalues \& eigenvectors
 
 An eigenvector **v**  of a matrix A is a vector such as:  
-A**v** = l**v**  
-where l is called eigen value of A.
+A **v** = s **v**  
+where s is called eigen value of A.
 
 ## Factorizations
 ### SVD
