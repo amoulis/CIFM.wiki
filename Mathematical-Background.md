@@ -3,13 +3,13 @@
 
 vector: **v** = [a1 a2 ... an]
 
-Matrix :  
+Matrix (_mxn_) :  
 **A**=  
 
 <ul>
 <p>|a11 ..... a1n|</p>  
 <p>|...................|</p>  
-<p>|an1 .....  ann|</p>  
+<p>|an1 .....  anm|</p>  
 </ul>
 Usuals computations (A, and B are nxm Matrix, and **v** is a vector):  
 * A*B  
@@ -20,7 +20,35 @@ Usuals computations (A, and B are nxm Matrix, and **v** is a vector):
 * A' (transpose of A)
 * com(A) (Commatrix of A)
 
+## Important properties
+### determinant
+It is a value associated with squarred matrix It carries important informations about matrix.  
+For _2x2_ matrix with values :  
+A =  
+<ul>
+<p>|a b|</p>
+<p>|c d|</p>
+</ul>
+It is: _ad_ - _cb_  
+
+For _3x3_ matrix with values :  
+A =  
+<ul>
+<p>|a b c|</p>
+<p>|d e f|</p>
+<p>|g h i|</p>
+</ul>
+It is: (_aei_ + _bfg_ + _cdh_) - (_ceg_ + _bdi_ + _afh_)  
+
+For more than _2x2_ matrix, the matrix needs to be divided into smaller _2x2_ matrix and the determinant of each sub-matrix has to be computed.  
+
+There is several methods to compute in faster way the determinant of a matrix. Usually using eigenvalues and matrix factorization.
+
+### eigenvalues \& eigenvectors
+
 ## Factorizations
+### LU
+### Choleski
 
 ## Solving Ax = b
 
