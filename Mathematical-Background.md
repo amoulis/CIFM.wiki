@@ -3,7 +3,7 @@
 
 vector: **v** = [a1 a2 ... an]
 
-Matrix (_mxn_) :  
+Matrix (_nxm_) (n rows and m columns):  
 **A**=  
 
 <ul>
