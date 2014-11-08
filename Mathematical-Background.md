@@ -47,6 +47,8 @@ There is several methods to compute in faster way the determinant of a matrix. U
 ### eigenvalues \& eigenvectors
 
 ## Factorizations
+### SVD
+### EVD
 ### LU
 ### Choleski
 
