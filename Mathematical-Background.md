@@ -1,7 +1,7 @@
 # Introduction of Matrix concept
 ## Brief overview of Matrix and computations
 
-vector; **v** = [a1 a2 ... an]
+vector: **v** = [a1 a2 ... an]
 
 Matrix :  
 **A**=  
