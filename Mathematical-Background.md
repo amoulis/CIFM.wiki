@@ -1,11 +1,24 @@
 # Introduction of Matrix concept
+## Brief overview of Matrix and computations
 
-vector = [a1 a2 ... an]
+vector; **v** = [a1 a2 ... an]
 
 Matrix :  
-&nbsp;&nbsp;&nbsp;&nbsp;[a11 ..... a1n|  
-&nbsp;&nbsp;&nbsp;&nbsp;|...................|  
-&nbsp;&nbsp;&nbsp;&nbsp;|an1 .....  ann]
+**A**=  
+<ul>
+<p>|a11 ..... a1n|</p>  
+<p>|...................|</p>  
+<p>|an1 .....  ann|</p>  
+</ul>
+Usuals computations (A, and B are nxm Matrix, and **v** is a vector):  
+* A*B  
+* A.\*B (element-wise multiplication)  
+* A* **v** (results in vector)  
+* A^(-1) (inverse of matrix. usually not computed)  
+* A+B  
+* A' (transpose of A)
+* com(A) (Commatrix of A)
+
 
 # Links
 Here is everything needed to know in order to understand CIFM.
