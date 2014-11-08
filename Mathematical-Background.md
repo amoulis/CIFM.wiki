@@ -1,12 +1,11 @@
-
 # Introduction of Matrix concept
 
 vector = [a1 a2 ... an]
 
 Matrix :  
-[a11 ..... a1n  
-           ...........  
-           an1 .....  ann]
+&nbsp;&nbsp;&nbsp;&nbsp;[a11 ..... a1n|  
+&nbsp;&nbsp;&nbsp;&nbsp;|...................|  
+&nbsp;&nbsp;&nbsp;&nbsp;|an1 .....  ann]
 
 # Links
 Here is everything needed to know in order to understand CIFM.
