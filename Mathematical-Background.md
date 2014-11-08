@@ -50,7 +50,8 @@ There is several methods to compute in faster way the determinant of a matrix. U
 An eigenvector **v**  of a matrix A is a vector such as:  
 A **v** = s **v**  
 Where s is called eigenvalue of A.  
-Note that det(A) = Product of eigevalues of A.
+Note that det(A) = Product of eigevalues of A.  
+An other way of finding the eigenvalues of A is to solve the equation: det(A-sI) = 0, where I is the identity matrix (zero everywhere 1 one the diagonal).
 
 ## Factorizations
 ### SVD
