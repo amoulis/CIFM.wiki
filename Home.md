@@ -6,14 +6,13 @@ There is, for now, no innovation intended, just a way of learning C++ in a more 
 But, who knows ? Maybe later there would be more.
 
 # Project Presentation
-[Here](https://github.com/amoulis/CIFM/wiki/Project-Presentation)
+You'll find a presentation of the project: [Here](https://github.com/amoulis/CIFM/wiki/Project-Presentation)
 
 # Mathematical Background
 What is what ?
 [mathematical Background readings](https://github.com/amoulis/CIFM/wiki/Mathematical-Background)
 # To Do List
-Whats is next ?
-You'll find a presentation of the project : [To Do List](https://github.com/amoulis/CIFM/wiki/Todo-List)
+Whats is next ? [To Do List](https://github.com/amoulis/CIFM/wiki/Todo-List)
 
 
 # Author and Licensing
