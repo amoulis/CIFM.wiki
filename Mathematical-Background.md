@@ -59,9 +59,14 @@ where I is the identity matrix (zero everywhere 1 one the diagonal).
 ## Factorizations
 ### SVD
 ### EVD
+A = X*S*inv(X)  
+S containing the eignevalues of A on its diagonal
 ### LU
+A = LU  
+L: Lower triangular  
+U :Upper triangular
 ### Choleski
-
+A = LL'
 ## Solving Ax = b
 
 # Links
