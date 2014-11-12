@@ -77,3 +77,4 @@ http://en.wikipedia.org/wiki/Matrix_(mathematics)
 http://en.wikipedia.org/wiki/Determinant
 http://www.netlib.org/utk/papers/autoblock/node2.html
 http://rosettacode.org/wiki/Cholesky_decomposition#C
+https://www3.nd.edu/~zxu2/acms40390F12/Lec-7.3.pdf
