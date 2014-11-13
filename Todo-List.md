@@ -18,3 +18,8 @@ This project is done during free time, that's why there is no starting or ending
 |Task| status|
 |----|-------|
 |Faster matrix product algorithm|NS|
+
+# wiki to do
+
+Jacobi algorithm
+CMatrix
