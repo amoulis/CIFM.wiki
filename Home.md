@@ -14,6 +14,8 @@ What is what ?
 # To Do List
 Whats is next ? [To Do List](https://github.com/amoulis/CIFM/wiki/Todo-List)
 
+# Software and Architecture
+Want to know more about the project structurea nd organization? [Here](https://github.com/amoulis/CIFM/wiki/Library-and-Software-Architecture)
 
 # Author and Licensing
 
