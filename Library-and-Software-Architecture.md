@@ -6,5 +6,5 @@
 * **shell** : function for a "fake" shell. Works with the functions of analyzeString
 
 # CMatrix
-
+More details: [https://github.com/amoulis/CIFM/wiki/CMatrix-class](Here)
 # analyzeString
