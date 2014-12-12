@@ -70,7 +70,9 @@ A = LL'
 ## Solving Ax = b
 
 Let's take the equation : Ax = b (1)  
-The easiest way to see a solution is x = bA^(-1) 
+The easiest way to see a solution is x = b<a href="http://www.codecogs.com/eqnedit.php?latex=A^{-1}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?A^{-1}" title="A^{-1}" /></a>  
+
+However, we usually don't compute the inverse of a regular Matrix. It's too much time consuming. There is other solutions. The one CIFM uses is : the Jacobi Algorithm.  
 
 # Links
 Here is everything needed to know in order to understand CIFM.
