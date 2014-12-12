@@ -69,6 +69,9 @@ U :Upper triangular
 A = LL'
 ## Solving Ax = b
 
+Let's take the equation : Ax = b (1)  
+The easiest way to see a solution is x = bA^(-1) 
+
 # Links
 Here is everything needed to know in order to understand CIFM.
 Some intersesting links to take a look:
