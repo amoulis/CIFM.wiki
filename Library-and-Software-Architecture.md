@@ -29,3 +29,16 @@ Then among the functions you'll find the usual:
 Of course, you'll also find getters and setters for the CMatrix object.
 
 # CShell
+
+A shell is a CShell object containing:  
+
+* **data** a string containing the commands, or computations wanted by the user
+* **nameSession** Name of a session (in order to differenciate several sessions)
+* **lineNumber** number of entries in the session  
+
+Important functions are:  
+
+* **analyzeString** Decode character by character the string. In order to executes the actions
+* **isOperator** returns if the current character is an operator (*,+,-,/, ...) or not
+* **getString/setString**  getters/setters
+* **DaemonLaunch** Daemon of teh shell (infinite loop, where the user enters the commands)
