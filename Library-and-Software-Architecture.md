@@ -18,13 +18,13 @@ There is the CMatrux class that contains:
 
 Then among the functions you'll find the usual:
 
-* Additions (matrix + matrix but also matrix + scalar (yes, it does not makes sense in a mathematical point of view. It was just a way for testing and debugging thing. It works like : A[i,j] = A[i,j]+scalar))
-* Multiplications (matrix x matrix, matrix x scalar, matrix x vector, vector x vector)
-* Transpose
-* Cholesky decomposition
-* Jacobi algorithm (to solve Ax = b)
-* Norm of a vector
-* LU decomposition
+* **Additions** (matrix + matrix but also matrix + scalar (yes, it does not makes sense in a mathematical point of view. It was just a way for testing and debugging thing. It works like : A[i,j] = A[i,j]+scalar))
+* **Multiplications** (matrix x matrix, matrix x scalar, matrix x vector, vector x vector)
+* **Transpose**
+* **Cholesky** decomposition
+* **Jacob**i algorithm (to solve Ax = b)
+* **Norm** of a vector
+* **LU** decomposition
 
 Of course, you'll also find getters and setters for the CMatrix object.
 
