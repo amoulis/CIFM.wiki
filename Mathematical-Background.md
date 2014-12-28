@@ -74,6 +74,17 @@ The easiest way to see a solution is x = b<a href="http://www.codecogs.com/eqned
 
 However, we usually don't compute the inverse of a regular Matrix. It's too much time consuming. There is other solutions. The one CIFM uses is : the Jacobi Algorithm.  
 
+## Jacobi algorithm
+
+The algorithm is only working for diagonally dominant matrix (that means: |A[i,i]| >= sum(|A[i,j]|)).  
+
+First, A is decomposed as: A = D+R, where D is only the diagonal of A.  
+Then, we build the following sequence:  
+
+x(k+1) = inv(D)(b-Rx(k))  
+
+This is done until convergence (spectral radius of inv(D)*R < 1, spectral radius being the supremum of the absolute values). 
+
 # Links
 Here is everything needed to know in order to understand CIFM.
 Some intersesting links to take a look:
