@@ -2,7 +2,7 @@
 
 The project is divided in different .cpp and .hpp files.  
 
-* **main.cpp** : Launch the shell Deamon
+* **main.cpp** : Launch the shell Daemon
 * **CMatrix.cpp/.hpp**: matrix object and functions for mathematics.
 * **CShel.cpp/.hpp**: contains every function that is needed for the shell. It also contains the analyzeString function that decode and executes what the user have enter.  
 
