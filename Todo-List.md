@@ -10,7 +10,7 @@ This project is done during free time, that's why there is no starting or ending
 |Overflow Handling|NS|
 |Decomposition (LU, Cholesky ...)|done|
 |eigenvalues eigenvectors|NS|
-|Jacobi algorithm|in progress|
+|Jacobi algorithm|Done|
 
 
 #Optimization
@@ -22,4 +22,3 @@ This project is done during free time, that's why there is no starting or ending
 # wiki to do
 
 Jacobi algorithm
-CMatrix
