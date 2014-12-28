@@ -1,10 +1,31 @@
 # Overview
 
-* **main**
-* **CMatrix** : matrix object and functions for mathematics
-* **analyzeString** : understand and execute the opertions that the user enters with the keyboard
-* **shell** : function for a "fake" shell. Works with the functions of analyzeString
+The project is divided in different .cpp and .hpp files.  
+
+* **main.cpp** : Launch the shell Deamon
+* **CMatrix.cpp/.hpp**: matrix object and functions for mathematics.
+* **CShel.cpp/.hpp**: contains every function that is needed for the shell. It also contains the analyzeString function that decode and executes what the user have enter.  
 
 # CMatrix
-More details: [https://github.com/amoulis/CIFM/wiki/CMatrix-class](Here)
-# analyzeString
+
+First thing that came to mind by taking a look at the file: there's a lot of functions.  
+There is the CMatrux class that contains:  
+
+* **width** Number of columns
+* **height** Number of lines
+* **data** What contians the matrix (the nxm numbers)
+* **name** A name for the matrix, if the user wants one. 
+
+Then among the functions you'll find the usual:
+
+* Additions (matrix + matrix but also matrix + scalar (yes, it does not makes sense in a mathematical point of view. It was just a way for testing and debugging thing. It works like : A[i,j] = A[i,j]+scalar))
+* Multiplications (matrix x matrix, matrix x scalar, matrix x vector, vector x vector)
+* Transpose
+* Cholesky decomposition
+* Jacobi algorithm (to solve Ax = b)
+* Norm of a vector
+* LU decomposition
+
+Of course, you'll also find getters and setters for the CMatrix object.
+
+# CShell
