@@ -5,7 +5,7 @@ The project is divided in different .cpp and .hpp files.
 * **main.cpp** : Launch the shell Daemon
 * **CMatrix.cpp/.hpp**: matrix object and functions for mathematics.
 * **CShel.cpp/.hpp**: contains every function that is needed for the shell. It also contains the analyzeString function that decode and executes what the user have enter.  
-
+* **CStats.cpp/.hpp**: very simple statistics functions (mean, median ...)
 # CMatrix
 
 First thing that came to mind by taking a look at the file: there's a lot of functions.  
