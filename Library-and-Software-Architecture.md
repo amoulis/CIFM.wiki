@@ -4,7 +4,7 @@ The project is divided in different .cpp and .hpp files.
 
 * **main.cpp** : Launch the shell Daemon
 * **CMatrix.cpp/.hpp**: matrix object and functions for mathematics.
-* **CShel.cpp/.hpp**: contains every function that is needed for the shell. It also contains the analyzeString function that decode and executes what the user have enter.  
+* **CShell.cpp/.hpp**: contains every function that is needed for the shell. It also contains the analyzeString function that decode and executes what the user have enter.  
 * **CStats.cpp/.hpp**: very simple statistics functions (mean, median ...)  
 
 # CMatrix
@@ -42,4 +42,14 @@ Important functions are:
 * **analyzeString** Decode character by character the string. In order to executes the actions
 * **isOperator** returns if the current character is an operator (*,+,-,/, ...) or not
 * **getString/setString**  getters/setters
-* **DaemonLaunch** Daemon of teh shell (infinite loop, where the user enters the commands)
+* **DaemonLaunch** Daemon of the shell (infinite loop, where the user enters the commands)
+
+# CStats
+
+Very, very, very basic operations : 
+* Expected value
+* mean
+* standard deviation
+* median
+
+that's all (at least for now, probably forever).
